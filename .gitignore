@@ -1,0 +1,31 @@
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Dependencies (wenn verwendet)
+vendor/
+node_modules/
+
+# Build/Cache
+.cache/
+.dist/
+
+# App-Daten (nicht versionieren)
+data/app.sqlite
+data/backups/
+data/*.sqlite
+data/*.db
+
+# Archive/Exporte
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tar.bz2
+
+# Composer (falls später genutzt)
+composer.lock
+composer.phar
